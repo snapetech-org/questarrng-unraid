@@ -1,5 +1,15 @@
 # QuestarrNG for Unraid
 
+<p align="center">
+  <a href="https://github.com/snapetech-org/QuestarrNG/releases/latest"><img src="https://img.shields.io/github/v/release/snapetech-org/QuestarrNG?sort=date&amp;label=QuestarrNG&amp;color=007ec6" alt="QuestarrNG application release"></a>
+  <a href="https://github.com/orgs/snapetech-org/packages/container/package/questarrng"><img src="https://img.shields.io/badge/docker-questarrng-007ec6?logo=docker&amp;logoColor=white" alt="docker questarrng"></a>
+  <a href="templates/questarrng.xml"><img src="https://img.shields.io/badge/Unraid-template-eb6036?logo=unraid&amp;logoColor=white" alt="Unraid template"></a>
+  <br>
+  <a href="ca_profile.xml"><img src="https://img.shields.io/badge/CA-profile-6949b8" alt="CA profile"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-GPL--3.0-de5a32" alt="license GPL-3.0"></a>
+  <a href="https://github.com/snapetech-org/QuestarrNG/issues"><img src="https://img.shields.io/badge/support-issues-5865f2?logo=github&amp;logoColor=white" alt="support issues"></a>
+</p>
+
 This repository contains QuestarrNG's standalone Unraid Community Applications
 profile and Docker template. Application source, releases, and GHCR images are
 maintained in [QuestarrNG](https://github.com/snapetech-org/QuestarrNG).
